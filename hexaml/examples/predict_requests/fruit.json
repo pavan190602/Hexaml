@@ -1,0 +1,7 @@
+{
+  "records": [
+    { "weight_grams": 180.0, "diameter_cm": 7.6, "color": "red",    "has_peel_you_remove": "no"  },
+    { "weight_grams": 9.5,   "diameter_cm": 1.9, "color": "purple", "has_peel_you_remove": "no"  },
+    { "weight_grams": 115.0, "diameter_cm": 3.4, "color": "yellow", "has_peel_you_remove": "yes" }
+  ]
+}
