@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "customer_id": "C99001",
+      "tenure_months": 3,
+      "monthly_charges": 89.5,
+      "support_tickets": 4,
+      "contract": "month-to-month",
+      "city": "city_12",
+      "autopay": "no"
+    },
+    {
+      "customer_id": "C99002",
+      "tenure_months": 48,
+      "monthly_charges": 45.0,
+      "support_tickets": 0,
+      "contract": "two-year",
+      "city": "city_3",
+      "autopay": "yes"
+    }
+  ]
+}

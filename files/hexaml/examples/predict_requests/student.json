@@ -1,0 +1,6 @@
+{
+  "records": [
+    { "hours_studied_per_week": 15, "sleep_hours_per_night": 8.0, "classes_missed": 1, "has_tutor": "yes", "favorite_subject": "math" },
+    { "hours_studied_per_week": 2,  "sleep_hours_per_night": 5.5, "classes_missed": 9, "has_tutor": "no",  "favorite_subject": "sports" }
+  ]
+}

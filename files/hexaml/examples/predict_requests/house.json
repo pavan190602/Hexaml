@@ -1,0 +1,6 @@
+{
+  "records": [
+    { "sqft": 2200, "beds": 4, "age_years": 5,  "neighborhood": "downtown" },
+    { "sqft": 900,  "beds": 2, "age_years": 40, "neighborhood": "south" }
+  ]
+}
